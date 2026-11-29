@@ -3,10 +3,7 @@
     position: sticky;
     top: 0;
     z-index: 100;
-    background: #080b12;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-    box-shadow: 0 4px 28px rgba(0, 0, 0, 0.6);
-    transition: background 0.3s ease;
+    background: transparent;
 }
 
 /* --- Tầng 1: Navigation Top Bar --- */
@@ -15,8 +12,7 @@
     justify-content: space-between;
     align-items: center;
     padding: 8px 48px;
-    background: rgba(8, 11, 18, 0.95);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    background: transparent;
 }
 
 @media (min-width: 1500px) {
@@ -337,8 +333,7 @@
     flex-direction: column;
     gap: 16px;
     padding: 20px 48px 16px;
-    background: rgba(10, 14, 23, 0.7);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    background: transparent;
     max-height: 180px;
     transition: max-height 0.24s ease, padding 0.24s ease, opacity 0.18s ease;
 }
