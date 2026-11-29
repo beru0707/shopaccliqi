@@ -1435,7 +1435,7 @@ function renderHistoryPagination(container, page, hasMore, onPage) {
     wrapper.className = "page-numbers-wrapper";
 
     // Hiển thị tối đa 10 trang xung quanh trang hiện tại
-    const totalVisible = hasMore ? page + 3 : page;
+    const totalVisible = hasMore ? page + 1 : page;
     const startPage = Math.max(1, page - 5);
     for (let i = startPage; i <= totalVisible; i++) {
         const btn = document.createElement("button");
