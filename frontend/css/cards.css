@@ -13,22 +13,22 @@
 
 /* ===== 7. THẺ TÀI KHOẢN (MINIMALIST GAMING CARD) ===== */
 .card {
-    background: rgba(13, 17, 23, 0.90);
-    border: 1px solid rgba(255, 255, 255, 0.07);
+    background: #131823;
+    border: 1px solid rgba(255, 255, 255, 0.08);
     border-radius: var(--radius);
     overflow: hidden;
     display: flex;
     flex-direction: column;
-    box-shadow: var(--shadow);
-    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.38);
+    transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
     position: relative;
     cursor: pointer;
 }
 
     .card:hover {
-        transform: translateY(-5px);
-        border-color: rgba(245, 158, 11, 0.45);
-        box-shadow: 0 16px 36px -8px rgba(0, 0, 0, 0.75), 0 0 20px rgba(245, 158, 11, 0.14);
+        transform: translateY(-4px);
+        border-color: rgba(255, 255, 255, 0.18);
+        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55);
     }
 
 /* Vùng chứa ảnh acc */
@@ -569,15 +569,15 @@
         }
 
     .btn-sm.btn-buy {
-        background: linear-gradient(135deg, #fbbf24, #d97706);
-        color: #1a1202;
+        background: #d99b38;
+        color: #141923;
         font-weight: 700;
-        box-shadow: 0 2px 10px rgba(245, 158, 11, 0.30);
+        box-shadow: none;
     }
 
         .btn-sm.btn-buy:hover {
-            filter: brightness(1.1);
-            box-shadow: 0 4px 14px rgba(245, 158, 11, 0.50);
+            background: #e5a946;
+            box-shadow: none;
         }
 
 .badge-sold-pill {
