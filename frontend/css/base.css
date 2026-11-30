@@ -56,8 +56,8 @@ body {
             radial-gradient(ellipse 60% 50% at 20% 30%, rgba(37, 99, 235, 0.14) 0%, transparent 70%),
             radial-gradient(ellipse 50% 40% at 80% 20%, rgba(59, 130, 246, 0.08) 0%, transparent 65%),
             url('../images/banner.png'), url('https://res.cloudinary.com/zv0jlmxj/image/upload/v1788875838/ChatGPT_Image_20_55_41_8_thg_9_2026.png');
-        background-size: 100% auto;
-        background-position: center top;
+        background-size: cover, auto, auto, cover, cover;
+        background-position: center center;
         background-repeat: no-repeat;
         pointer-events: none;
         transform: translateZ(0);

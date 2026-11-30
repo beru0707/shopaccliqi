@@ -54,10 +54,20 @@
     .top-bar {
         position: relative;
         display: flex;
+        grid-template-columns: unset;
         align-items: center;
         justify-content: space-between;
         padding: 10px 16px;
         min-height: 58px;
+    }
+
+    .top-bar > .nav-links {
+        justify-self: unset;
+    }
+
+    .top-bar > #auth-actions,
+    .top-bar > .user-profile-top {
+        justify-self: unset;
     }
 
     /* Ẩn ô sắp xếp Tầng 2, Hiện ô sắp xếp Tầng 1 lệch sang trái */
