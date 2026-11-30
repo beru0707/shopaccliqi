@@ -1,57 +1,65 @@
 /* =========================================================
-   SHOP ACC LIQI - GAMING ESPORTS THEME (PHONG CÁCH LIÊN QUÂN)
-   Chỉ chỉnh CSS giao diện. Giữ nguyên 100% ID, Class, JS Selectors
+   SHOP ACC LIQI - MINIMALIST DARK GAMING THEME
+   Electric Blue Accent Edition
    ========================================================= */
 
 /* ===== 1. DESIGN TOKENS & BIẾN MÀU SẮC ===== */
 :root {
-    /* Nền & Chiều sâu Dark Gaming - tone từ banner (navy-black) */
-    --bg: #07090f;
-    --bg-elevated: #0e1220;
-    --bg-glass: rgba(14, 18, 32, 0.84);
-    --surface: #161e34;
-    --surface-hover: #1e2a48;
-    --surface-active: #263556;
-    /* Hệ màu Hoàng Kim & Esports Liên Quân */
-    --gold: #f8c030;
-    --gold-light: #ffe050;
-    --gold-dark: #c08820;
-    --gold-gradient: linear-gradient(135deg, #fff0a0 0%, #f8c030 50%, #c08820 100%);
-    --gold-soft: rgba(248, 192, 48, 0.14);
-    --gold-glow: 0 0 22px rgba(248, 192, 48, 0.40);
-    /* Màu Đấu Giá - Xanh Huyền Bí (banner blue) */
-    --purple: #2040a8;
-    --purple-dark: #101060;
-    --purple-gradient: linear-gradient(135deg, #4060c8 0%, #2040a8 50%, #101060 100%);
-    --purple-glow: 0 0 18px rgba(32, 64, 168, 0.50);
-    /* Màu Nút Mua - Đỏ Chiến Binh (banner crimson) */
-    --orange: #c0001c;
-    --orange-gradient: linear-gradient(135deg, #e02030 0%, #c0001c 50%, #800012 100%);
-    --orange-glow: 0 4px 18px rgba(192, 0, 28, 0.50);
-    /* Màu Trạng Thái */
-    --maroon: #c0001c;
-    --maroon-soft: rgba(192, 0, 28, 0.16);
+    /* Nền Dark — sạch, tối giản */
+    --bg: #080b12;
+    --bg-elevated: #0d1117;
+    --bg-glass: rgba(13, 17, 23, 0.90);
+    --surface: #111826;
+    --surface-hover: #182033;
+    --surface-active: #1e2a42;
+
+    /* Accent chính — Electric Blue */
+    --gold: #3b82f6;
+    --gold-light: #60a5fa;
+    --gold-dark: #2563eb;
+    --gold-gradient: linear-gradient(135deg, #93c5fd 0%, #3b82f6 50%, #1d4ed8 100%);
+    --gold-soft: rgba(59, 130, 246, 0.12);
+    --gold-glow: 0 0 22px rgba(59, 130, 246, 0.35);
+    --border-gold: rgba(59, 130, 246, 0.30);
+    --paper-line: rgba(59, 130, 246, 0.25);
+
+    /* Màu Đấu Giá — Tím */
+    --purple: #7c3aed;
+    --purple-dark: #4c1d95;
+    --purple-gradient: linear-gradient(135deg, #a78bfa 0%, #7c3aed 50%, #4c1d95 100%);
+    --purple-glow: 0 0 18px rgba(124, 58, 237, 0.45);
+
+    /* Nút Mua — Blue tối hơn */
+    --orange: #2563eb;
+    --orange-gradient: linear-gradient(135deg, #3b82f6 0%, #2563eb 50%, #1e40af 100%);
+    --orange-glow: 0 4px 18px rgba(37, 99, 235, 0.45);
+
+    /* Trạng thái */
+    --maroon: #ef4444;
+    --maroon-soft: rgba(239, 68, 68, 0.16);
     --success: #10b981;
     --success-soft: rgba(16, 185, 129, 0.16);
-    /* Màu Chữ & Dòng kẻ */
-    --ink: #f1f5f9;
-    --ink-muted: #94a3b8;
-    --ink-subtle: #64748b;
+
+    /* Màu Chữ */
+    --ink: #e2e8f0;
+    --ink-muted: #8898aa;
+    --ink-subtle: #556070;
     --paper: #f8fafc;
-    --paper-line: rgba(248, 192, 48, 0.35);
+
     /* Bo góc & Viền */
     --radius-sm: 8px;
-    --radius: 16px;
-    --radius-lg: 22px;
+    --radius: 14px;
+    --radius-lg: 20px;
     --radius-pill: 9999px;
-    --border-subtle: rgba(255, 255, 255, 0.08);
-    --border-gold: rgba(248, 192, 48, 0.35);
+    --border-subtle: rgba(255, 255, 255, 0.07);
+
     /* Đổ bóng */
-    --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.40);
-    --shadow: 0 12px 32px -6px rgba(0, 0, 0, 0.70), 0 4px 12px -2px rgba(0, 0, 0, 0.45);
-    --shadow-lg: 0 24px 54px -10px rgba(0, 0, 0, 0.90), 0 0 35px rgba(248, 192, 48, 0.14);
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.35);
+    --shadow: 0 8px 24px -4px rgba(0, 0, 0, 0.60), 0 2px 8px -2px rgba(0, 0, 0, 0.35);
+    --shadow-lg: 0 20px 50px -10px rgba(0, 0, 0, 0.85), 0 0 30px rgba(59, 130, 246, 0.10);
+
     /* Typography */
-    --font-display: "Spectral", Georgia, serif;
+    --font-display: "Be Vietnam Pro", system-ui, sans-serif;
     --font-body: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
 }
 

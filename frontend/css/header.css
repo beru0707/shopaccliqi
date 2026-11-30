@@ -1,76 +1,57 @@
-/* ===== 3. SITE HEADER (2 TẦNG CHUYÊN NGHIỆP) ===== */
+/* ===== 3. SITE HEADER (MINIMALIST — LOGO TRÁI / MENU TRÁI / AUTH PHẢI) ===== */
 .site-header {
     position: sticky;
     top: 0;
     z-index: 100;
-    background: transparent;
+    background: rgba(8, 11, 18, 0.80);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-bottom: 1px solid rgba(59, 130, 246, 0.12);
+    box-shadow: 0 1px 0 rgba(255,255,255,0.04), 0 4px 24px rgba(0,0,0,0.3);
 }
 
 /* --- Tầng 1: Navigation Top Bar --- */
 .top-bar {
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    padding: 8px 48px;
-    background: transparent;
-}
-
-@media (min-width: 1500px) {
-    .top-bar {
-        display: grid;
-        grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
-        justify-content: initial;
-    }
-
-        .top-bar > .brand-link {
-            grid-column: 1;
-            justify-self: start;
-        }
-
-        .top-bar > .nav-links {
-            grid-column: 2;
-            justify-self: center;
-        }
-
-        .top-bar > #auth-actions,
-        .top-bar > .user-profile-top {
-            grid-column: 3;
-            justify-self: end;
-        }
+    gap: 32px;
+    padding: 0 40px;
+    height: 64px;
 }
 
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 2px;
+    flex: 1;
 }
 
 .nav-item {
     color: var(--ink-muted);
     text-decoration: none;
-    font-size: 0.92rem;
+    font-size: 0.88rem;
     font-weight: 600;
-    padding: 8px 18px;
-    border-radius: var(--radius-pill);
+    padding: 7px 14px;
+    border-radius: var(--radius-sm);
     border: 1px solid transparent;
-    transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+    transition: all 0.18s ease;
     display: inline-flex;
     align-items: center;
     gap: 6px;
+    white-space: nowrap;
 }
 
     .nav-item:hover {
         color: #ffffff;
-        background: rgba(255, 255, 255, 0.08);
-        border-color: rgba(255, 255, 255, 0.12);
-        transform: translateY(-1px);
+        background: rgba(255, 255, 255, 0.07);
+        border-color: rgba(255, 255, 255, 0.09);
     }
 
     .nav-item.active {
         color: #ffffff;
-        background: linear-gradient(135deg, rgba(245, 158, 11, 0.24), rgba(217, 119, 6, 0.12));
-        border-color: rgba(245, 158, 11, 0.45);
-        box-shadow: 0 0 16px rgba(245, 158, 11, 0.22);
+        background: rgba(59, 130, 246, 0.14);
+        border-color: rgba(59, 130, 246, 0.35);
+        box-shadow: 0 0 12px rgba(59, 130, 246, 0.15);
     }
 
 .link-btn {
@@ -113,20 +94,20 @@
     position: relative;
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 10px;
     cursor: pointer;
-    padding: 5px 14px 5px 8px;
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(245, 158, 11, 0.28);
+    padding: 5px 12px 5px 6px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(59, 130, 246, 0.22);
     border-radius: var(--radius-pill);
-    transition: all 0.22s ease;
-    box-shadow: var(--shadow-sm);
+    transition: all 0.2s ease;
+    margin-left: auto;
 }
 
     .user-profile-top:hover {
-        background: rgba(245, 158, 11, 0.12);
+        background: rgba(59, 130, 246, 0.10);
         border-color: var(--gold);
-        box-shadow: 0 0 16px rgba(245, 158, 11, 0.25);
+        box-shadow: 0 0 14px rgba(59, 130, 246, 0.20);
     }
 
 .user-avatar {
@@ -173,10 +154,10 @@
     right: 0;
     left: auto;
     min-width: 230px;
-    background: var(--bg-elevated);
-    border: 1px solid rgba(245, 158, 11, 0.35);
+    background: rgba(10, 14, 20, 0.98);
+    border: 1px solid rgba(59, 130, 246, 0.25);
     border-radius: var(--radius);
-    box-shadow: 0 18px 44px rgba(0, 0, 0, 0.8), 0 0 24px rgba(245, 158, 11, 0.12);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.75), 0 0 20px rgba(59, 130, 246, 0.10);
     padding: 8px;
     z-index: 120;
     display: flex;
@@ -216,9 +197,9 @@
 }
 
     .admin-menu-item:hover {
-        background: rgba(245, 158, 11, 0.15);
+        background: rgba(59, 130, 246, 0.12);
         color: var(--gold-light);
-        transform: translateX(3px);
+        transform: translateX(2px);
     }
 
 .admin-only-menu-item,
@@ -238,36 +219,32 @@
         color: #ff4971;
     }
 
-/* Brand Link & Icon Top Bar */
+/* Brand Link & Logo */
 .brand-link {
     display: inline-flex;
     align-items: center;
     text-decoration: none;
     flex-shrink: 0;
-    border-radius: 12px;
+    border-radius: 10px;
     overflow: hidden;
     line-height: 0;
 }
 
 .brand-banner {
-    width: clamp(180px, 22vw, 200px);
+    width: clamp(140px, 16vw, 180px);
     height: auto;
     aspect-ratio: 2170 / 725;
     object-fit: contain;
     display: block;
-    border-radius: 12px;
+    border-radius: 8px;
     border: none;
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
-    filter: none;
     image-rendering: -webkit-optimize-contrast;
     image-rendering: crisp-edges;
-    transition: transform 0.22s ease, opacity 0.22s ease;
+    transition: opacity 0.2s ease;
 }
 
 .brand-link:hover .brand-banner {
-    transform: scale(1.02);
-    opacity: 0.95;
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+    opacity: 0.88;
 }
 
 .brand-icon {
@@ -331,10 +308,11 @@
 .main-bar {
     display: flex;
     flex-direction: column;
-    gap: 16px;
-    padding: 20px 48px 16px;
+    gap: 0;
+    padding: 10px 40px 12px;
     background: transparent;
-    max-height: 180px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    max-height: 80px;
     transition: max-height 0.24s ease, padding 0.24s ease, opacity 0.18s ease;
 }
 
@@ -376,27 +354,27 @@
 
     .search-sort-row .search-box input {
         width: 100%;
-        height: 48px;
-        background: rgba(18, 24, 38, 0.75);
+        height: 44px;
+        background: rgba(13, 17, 23, 0.85);
         color: var(--ink);
-        border: 1px solid rgba(255, 255, 255, 0.1);
-        border-radius: 12px;
-        padding: 0 16px 0 48px;
+        border: 1px solid rgba(255, 255, 255, 0.09);
+        border-radius: 10px;
+        padding: 0 16px 0 46px;
         font-size: 14px;
         outline: none;
-        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+        box-shadow: none;
         font-family: var(--font-body);
         transition: all 0.2s ease;
     }
 
         .search-sort-row .search-box input::placeholder {
-            color: #64748b;
+            color: #556070;
         }
 
         .search-sort-row .search-box input:focus {
-            background: rgba(26, 35, 54, 0.95);
+            background: rgba(17, 24, 38, 0.98);
             border-color: var(--gold);
-            box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.25), 0 0 20px rgba(245, 158, 11, 0.15);
+            box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.18);
         }
 
     .search-sort-row .sort-box select {
@@ -441,12 +419,12 @@
     align-items: center;
     justify-content: space-between;
     gap: 18px;
-    width: 160px;
-    min-height: 48px;
-    padding: 0 18px;
-    border: 1px solid rgba(245, 158, 11, 0.28);
-    border-radius: 12px;
-    background: rgba(18, 24, 38, 0.9);
+    width: 150px;
+    min-height: 44px;
+    padding: 0 16px;
+    border: 1px solid rgba(59, 130, 246, 0.25);
+    border-radius: 10px;
+    background: rgba(13, 17, 23, 0.90);
     color: #e2e8f0;
     font-family: var(--font-body);
     font-size: 13.5px;
@@ -459,8 +437,8 @@
     .sort-trigger:hover,
     .sort-trigger[aria-expanded="true"] {
         border-color: var(--gold);
-        background: rgba(26, 35, 54, 0.98);
-        box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.16);
+        background: rgba(17, 24, 38, 0.98);
+        box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.14);
     }
 
     .sort-trigger:focus-visible {
@@ -492,20 +470,20 @@
     display: flex;
     flex-direction: column;
     width: 100%;
-    min-width: 170px;
+    min-width: 160px;
     padding: 6px;
-    border: 1px solid rgba(245, 158, 11, 0.24);
-    border-radius: 14px;
-    background: rgba(13, 18, 29, 0.98);
-    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45), 0 0 18px rgba(245, 158, 11, 0.08);
+    border: 1px solid rgba(59, 130, 246, 0.20);
+    border-radius: 12px;
+    background: rgba(10, 14, 20, 0.98);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
     backdrop-filter: blur(16px);
 }
 
 .sort-option {
     width: 100%;
-    padding: 10px 12px;
+    padding: 9px 12px;
     border: 0;
-    border-radius: 9px;
+    border-radius: 8px;
     background: transparent;
     color: #cbd5e1;
     font-family: var(--font-body);
@@ -520,12 +498,12 @@
     .sort-option:hover,
     .sort-option:focus-visible {
         outline: none;
-        background: rgba(245, 158, 11, 0.14);
+        background: rgba(59, 130, 246, 0.12);
         color: #fff;
     }
 
     .sort-option[aria-selected="true"] {
-        background: rgba(245, 158, 11, 0.2);
+        background: rgba(59, 130, 246, 0.18);
         color: var(--gold-light);
         font-weight: 700;
     }
@@ -570,8 +548,8 @@
     }
 
     .chip.active {
-        background: rgba(245, 158, 11, 0.14);
-        border-color: rgba(245, 158, 11, 0.35);
+        background: rgba(59, 130, 246, 0.14);
+        border-color: rgba(59, 130, 246, 0.35);
         color: var(--gold-light);
         font-weight: 600;
     }
@@ -593,14 +571,14 @@
 /* Khung Gợi ý tìm kiếm */
 .search-hints {
     position: absolute;
-    top: calc(100% + 12px);
+    top: calc(100% + 10px);
     left: 0;
     width: 100%;
-    background: rgba(18, 24, 36, 0.97);
-    border: 1px solid rgba(245, 158, 11, 0.35);
+    background: rgba(10, 14, 20, 0.97);
+    border: 1px solid rgba(59, 130, 246, 0.28);
     border-radius: var(--radius);
     padding: 16px 20px;
-    box-shadow: 0 18px 44px rgba(0, 0, 0, 0.85), 0 0 25px rgba(245, 158, 11, 0.1);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.75), 0 0 20px rgba(59, 130, 246, 0.08);
     z-index: 999;
     backdrop-filter: blur(20px);
     animation: dropdownFadeIn 0.2s ease;
@@ -640,6 +618,7 @@
 #auth-actions {
     display: flex;
     align-items: center;
+    margin-left: auto;
 }
 
 #auth-area {
