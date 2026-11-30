@@ -479,7 +479,20 @@
     letter-spacing: -0.3px;
 }
 
-.history-page-card, .topup-card {
+.history-page-card {
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    padding: 0;
+    box-shadow: none;
+}
+
+    .history-page-card .history-list {
+        max-height: none;
+        overflow-y: visible;
+    }
+
+.topup-card {
     background: linear-gradient(180deg, rgba(22, 29, 44, 0.95) 0%, rgba(13, 17, 26, 0.98) 100%);
     border: 1px solid rgba(245, 158, 11, 0.3);
     border-radius: var(--radius);
