@@ -70,9 +70,9 @@
 
     .nav-item.active {
         color: #ffffff;
-        background: rgba(59, 130, 246, 0.14);
-        border-color: rgba(59, 130, 246, 0.35);
-        box-shadow: 0 0 12px rgba(59, 130, 246, 0.15);
+        background: rgba(245, 158, 11, 0.14);
+        border-color: rgba(245, 158, 11, 0.35);
+        box-shadow: 0 0 12px rgba(245, 158, 11, 0.16);
     }
 
 .link-btn {
@@ -175,9 +175,9 @@
     left: auto;
     min-width: 230px;
     background: rgba(10, 14, 20, 0.98);
-    border: 1px solid rgba(59, 130, 246, 0.25);
+    border: 1px solid rgba(245, 158, 11, 0.25);
     border-radius: var(--radius);
-    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.75), 0 0 20px rgba(59, 130, 246, 0.10);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.75), 0 0 20px rgba(245, 158, 11, 0.10);
     padding: 8px;
     z-index: 120;
     display: flex;
@@ -217,7 +217,7 @@
 }
 
     .admin-menu-item:hover {
-        background: rgba(59, 130, 246, 0.12);
+        background: rgba(245, 158, 11, 0.12);
         color: var(--gold-light);
         transform: translateX(2px);
     }
@@ -394,7 +394,7 @@
         .search-sort-row .search-box input:focus {
             background: rgba(17, 24, 38, 0.98);
             border-color: var(--gold);
-            box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.18);
+            box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.20);
         }
 
     .search-sort-row .sort-box select {
@@ -442,7 +442,7 @@
     width: 150px;
     min-height: 44px;
     padding: 0 16px;
-    border: 1px solid rgba(59, 130, 246, 0.25);
+    border: 1px solid rgba(245, 158, 11, 0.26);
     border-radius: 10px;
     background: rgba(13, 17, 23, 0.90);
     color: #e2e8f0;
@@ -458,7 +458,7 @@
     .sort-trigger[aria-expanded="true"] {
         border-color: var(--gold);
         background: rgba(17, 24, 38, 0.98);
-        box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.14);
+        box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.16);
     }
 
     .sort-trigger:focus-visible {
@@ -492,7 +492,7 @@
     width: 100%;
     min-width: 160px;
     padding: 6px;
-    border: 1px solid rgba(59, 130, 246, 0.20);
+    border: 1px solid rgba(245, 158, 11, 0.22);
     border-radius: 12px;
     background: rgba(10, 14, 20, 0.98);
     box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
@@ -518,12 +518,12 @@
     .sort-option:hover,
     .sort-option:focus-visible {
         outline: none;
-        background: rgba(59, 130, 246, 0.12);
+        background: rgba(245, 158, 11, 0.12);
         color: #fff;
     }
 
     .sort-option[aria-selected="true"] {
-        background: rgba(59, 130, 246, 0.18);
+        background: rgba(245, 158, 11, 0.18);
         color: var(--gold-light);
         font-weight: 700;
     }
@@ -568,8 +568,8 @@
     }
 
     .chip.active {
-        background: rgba(59, 130, 246, 0.14);
-        border-color: rgba(59, 130, 246, 0.35);
+        background: rgba(245, 158, 11, 0.14);
+        border-color: rgba(245, 158, 11, 0.35);
         color: var(--gold-light);
         font-weight: 600;
     }
@@ -595,10 +595,10 @@
     left: 0;
     width: 100%;
     background: rgba(10, 14, 20, 0.97);
-    border: 1px solid rgba(59, 130, 246, 0.28);
+    border: 1px solid rgba(245, 158, 11, 0.28);
     border-radius: var(--radius);
     padding: 16px 20px;
-    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.75), 0 0 20px rgba(59, 130, 246, 0.08);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.75), 0 0 20px rgba(245, 158, 11, 0.08);
     z-index: 999;
     backdrop-filter: blur(20px);
     animation: dropdownFadeIn 0.2s ease;
