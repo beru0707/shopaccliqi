@@ -181,12 +181,18 @@
     grid-template-columns: 130px minmax(0, 1fr) minmax(320px, 36%);
     align-items: start;
     gap: 16px;
-    background: linear-gradient(180deg, rgba(26, 35, 54, 0.9) 0%, rgba(18, 24, 36, 0.95) 100%);
+    background: #131823;
     border: 1px solid rgba(255, 255, 255, 0.08);
     border-radius: var(--radius);
     padding: 16px;
-    box-shadow: var(--shadow-sm);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.38);
+    transition: border-color 0.22s ease, box-shadow 0.22s ease;
 }
+
+    .history-item:hover {
+        border-color: rgba(255, 255, 255, 0.16);
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.5);
+    }
 
     .history-item img {
         width: 130px;
